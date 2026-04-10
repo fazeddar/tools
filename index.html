@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arch Linux Inspired Web App</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div class="particle-layer" aria-hidden="true">
+        <span class="particle white"></span>
+        <span class="particle purple"></span>
+        <span class="particle white"></span>
+        <span class="particle purple"></span>
+        <span class="particle white"></span>
+        <span class="particle purple"></span>
+        <span class="particle white"></span>
+        <span class="particle purple"></span>
+        <span class="particle white"></span>
+        <span class="particle purple"></span>
+    </div>
+
+    <div class="app-shell">
+        <header class="top-bar">olivers tools</header>
+
+        <main class="app-main">
+            <h1 class="tools-text">tools</h1>
+
+            <section class="glass-panel">
+                <div class="button-row">
+                    <button class="outline-button" data-description="Button 1">1</button>
+                    <button class="outline-button" data-description="Button 2">2</button>
+                    <button class="outline-button" data-description="Button 3">3</button>
+                    <button class="outline-button" data-description="Button 4">4</button>
+                </div>
+                <div class="button-row">
+                    <button class="outline-button" data-description="Button 5">5</button>
+                    <button class="outline-button" data-description="Button 6">6</button>
+                    <button class="outline-button" data-description="Button 7">7</button>
+                    <button class="outline-button" data-description="Button 8">8</button>
+                </div>
+            </section>
+
+            <section class="glass-panel transparent-panel">
+            </section>
+        </main>
+    </div>
+
+    <div class="tooltip-panel" id="tooltipPanel">
+        <span class="tooltip-text" id="tooltipText"></span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
